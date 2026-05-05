@@ -1,20 +1,56 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+ # 🚀 ArticleLab
 
-# Run and deploy your AI Studio app
+ArticleLab is a multi-agent AI system that autonomously generates research-driven, SEO-optimized, and publish-ready articles using a coordinated pipeline of specialized agents.
 
-This contains everything you need to run your app locally.
+---
 
-View your app in AI Studio: https://ai.studio/apps/3d517151-60e0-425e-a457-921657cc19d5
+## 🧠 Overview
 
-## Run Locally
+Traditional AI tools generate text in a single step.  
+ArticleLab follows a **multi-stage pipeline** where different agents collaborate to produce high-quality content.
 
-**Prerequisites:**  Node.js
+From idea → research → SEO → HTML output — fully automated.
 
+---
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## ⚙️ Architecture
+
+The system is built using multiple specialized agents:
+
+- **Master Agent** → Orchestrates overall workflow  
+- **Research Agent** → Collects relevant data and insights  
+- **Competitor Analysis Agent** → Analyzes existing content  
+- **RAG Retrieval Agent** → Injects contextual knowledge  
+- **Writer Agent** → Generates structured article  
+- **SEO Agent** → Optimizes for search engines  
+- **Media Agent** → Adds visual placeholders  
+- **HTML Formatter Agent** → Produces clean HTML output  
+
+---
+
+## 🔄 Workflow
+
+1. Strategy Planning  
+2. Data Research  
+3. Competitor Analysis  
+4. Context Retrieval (RAG)  
+5. Article Writing  
+6. SEO Optimization  
+7. Media Structuring  
+8. HTML Formatting  
+
+---
+
+## 🛠️ Features
+
+- Multi-agent architecture  
+- Autonomous article generation  
+- Research-based content pipeline  
+- SEO optimization  
+- RAG (Retrieval-Augmented Generation) integration  
+- Clean HTML output  
+- Modular and scalable design  
+
+---
+
+## 📁 Project Structure
